@@ -1,0 +1,9 @@
+{
+  "name": "arabic-dev-kit",
+  "version": "0.1.0",
+  "description": "Skills for working on Arabic text in a repository: review the copy, read a diff that contains Arabic, and make the text searchable.",
+  "author": {
+    "name": "Omar Elshamy"
+  },
+  "keywords": ["arabic", "rtl", "i18n", "copy-review", "search"]
+}

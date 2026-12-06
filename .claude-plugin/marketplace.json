@@ -1,0 +1,14 @@
+{
+  "name": "arabic-dev-kit",
+  "description": "Plugins for working on Arabic text in a codebase.",
+  "owner": {
+    "name": "Omar Elshamy"
+  },
+  "plugins": [
+    {
+      "name": "arabic-dev-kit",
+      "source": "./plugins/arabic-dev-kit",
+      "description": "Skills for reviewing Arabic copy, reading a diff that contains Arabic, and making Arabic text searchable."
+    }
+  ]
+}
